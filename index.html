@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chalé Monjolo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="main-header" role="banner">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="img/logo.png" alt="Logo Chalé Monjolo" />
+      </div>
+
+      <!-- NAV DESKTOP -->
+      <nav class="main-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#o-chale">O Chalé</a></li>
+          <li><a href="#comodidades">Comodidades</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-wa" href="https://wa.me/message/5V5UHMD44VEFJ1" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-reserve" href="https://hbook-lb.hsystem.com.br/Booking?companyId=689e18ff34085b6a14ff087a" target="_blank" rel="noopener">Reservar</a>
+      </div>
+
+      <!-- BOTÃO HAMBÚRGUER (mobile) -->
+      <button class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-nav" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU MOBILE (DROPDOWN) -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Menu mobile">
+    <div class="mobile-nav-inner">
+      <img src="img/logo.png" alt="Logo Chalé Monjolo" class="mobile-logo" />
+      <ul class="mobile-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#o-chale">O Chalé</a></li>
+        <li><a href="#comodidades">Comodidades</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a class="btn btn-wa" href="https://wa.me/message/5V5UHMD44VEFJ1" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-reserve" href="https://hbook-lb.hsystem.com.br/Booking?companyId=689e18ff34085b6a14ff087a" target="_blank" rel="noopener">Reservar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO COM SLIDER -->
+  <section id="home" class="hero" aria-label="Destaques">
+    <div class="slides">
+      <div class="slide active" style="background-image:url('img/capahidro.jpeg')"></div>
+      <div class="slide" style="background-image:url('img/galeria12.jpeg')"></div>
+      <div class="slide" style="background-image:url('img/slide4.jpeg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <p class="subtitle">O SEU PRÓXIMO REFÚGIO</p>
+      <h2>Viva a Experiência Única </h2>
+      <a class="btn-hero" href="https://hbook-lb.hsystem.com.br/Booking?companyId=689e18ff34085b6a14ff087a" target="_blank" rel="noopener">
+        Ver disponibilidade e reservar
+      </a>
+      <p class="reserve-note">Reservas seguras através da nossa plataforma parceira.</p>
+    </div>
+
+    <div class="arrows">
+      <button class="arrow prev" aria-label="Slide anterior">&#10094;</button>
+      <button class="arrow next" aria-label="Próximo slide">&#10095;</button>
+    </div>
+    <div class="dots" aria-label="Navegação de slides"></div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="o-chale" class="about-section">
+    <div class="container about-grid">
+      <div class="about-text-content">
+        <p class="section-tag">O MONJOLO</p>
+        <h3>Mais Que um Chalé, uma Experiência</h3>
+        <p>O Chalé Monjolo é um refúgio exclusivo para casais, localizado em Lapinha da Serra, a 135 km de Belo Horizonte. Rodeado pela mata e próximo às cachoeiras mais bonitas da região, é o cenário ideal para momentos a dois.</p>
+        <p>Privacidade total, piscina aquecida de borda infinita, banheira de hidromassagem, cozinha completa, estacionamento privativo e café da manhã incluso.</p>
+      </div>
+      <div class="about-image-content">
+        <img src="img/slidepri.JPG" alt="Piscina privativa do chalé" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- COMODIDADES -->
+  <section id="comodidades" class="features-section">
+    <div class="container">
+      <h3>Comodidades Exclusivas</h3>
+      <div class="features-grid">
+        <div class="feature-item feature-piscina">
+          <div class="feature-content-overlay">
+            <h4>Piscina Privativa</h4>
+            <p>Borda infinita com vista para a natureza.</p>
+          </div>
+        </div>
+        <div class="feature-item feature-cozinha">
+          <div class="feature-content-overlay">
+            <h4>Cozinha Equipada</h4>
+            <p>Equipamentos de qualidade para suas receitas.</p>
+          </div>
+        </div>
+        <div class="feature-item feature-banheira">
+          <div class="feature-content-overlay">
+            <h4>Banheira de Hidromassagem</h4>
+            <p>Com vista para as montanhas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA COMPLETA -->
+  <section id="galeria" class="gallery-section">
+    <div class="container">
+      <h3>Nossa Galeria</h3>
+      <p class="gallery-intro">Veja em detalhes a beleza e o luxo do Chalé Monjolo.</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="img/WhatsApp Image 2025-10-15 at 08.43.58 (1).jpeg" alt="Vista da piscina e montanha"></div>
+        <div class="gallery-item"><img src="img/galeria10.jpeg" alt="Suíte principal iluminada"></div>
+        <div class="gallery-item"><img src="img/galeria11.jpeg" alt="Cozinha gourmet e jantar"></div>
+        <div class="gallery-item"><img src="img/galeria12.jpeg" alt="Banheira externa relaxante"></div>
+        <div class="gallery-item"><img src="img/galeria13.jpeg" alt="Vista noturna do chalé"></div>
+        <div class="gallery-item"><img src="img/galeria14.jpeg" alt="Deck com área de descanso"></div>
+        <div class="gallery-item"><img src="img/galeria15.jpeg" alt="Fachada diurna com jardim"></div>
+        <div class="gallery-item"><img src="img/galeria17.jpeg" alt="Detalhes rústicos do chalé"></div>
+        <div class="gallery-item"><img src="img/galeria18.jpeg" alt="Ambiente interno aconchegante"></div>
+        <div class="gallery-item"><img src="img/galeria19.jpeg" alt="Varanda com vista para a serra"></div>
+        <div class="gallery-item"><img src="img/galeria20.jpeg" alt="Área de convivência com lareira"></div>
+        <div class="gallery-item"><img src="img/capa2.jpeg" alt="Piscina e montanha ao fundo"></div>
+        <div class="gallery-item"><img src="img/capa3.jpeg" alt="Vista aérea do chalé"></div>
+        <div class="gallery-item"><img src="img/cozinha completa.jpeg" alt="Cozinha completa equipada"></div>
+        <div class="gallery-item"><img src="img/hidromassagem.jpeg" alt="Hidromassagem com vista"></div>
+        <div class="gallery-item"><img src="img/galeria30.jpeg" alt="Detalhes internos com decoração"></div>
+        <div class="gallery-item"><img src="img/WhatsApp Image 2025-10-15 at 08.59.15 (2).jpeg" alt="Fachada ao entardecer"></div>
+        <div class="gallery-item"><img src="img/galeria6.jpeg" alt="Ambiente iluminado à noite"></div>
+        <div class="gallery-item"><img src="img/galeria36.jpeg" alt="Ambiente iluminado à noite"></div>
+        <div class="gallery-item"><img src="img/chale completo.jpeg" alt="Ambiente iluminado à noite"></div>
+                <div class="gallery-item"><img src="img/camazaul.jpeg" alt="Ambiente iluminado à noite"></div>
+        <div class="gallery-item"><img src="img/picanha.jpeg" alt="Ambiente iluminado à noite"></div>
+        <div class="gallery-item"><img src="img/montanha.jpeg" alt="Ambiente iluminado à noite"></div>
+                <div class="gallery-item"><img src="img/lagoa2.jpeg" alt="Ambiente iluminado à noite"></div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-block">
+        <img class="footer-logo" src="img/logo.png" alt="Logo Chalé Monjolo" />
+        <p>Seu refúgio de luxo na montanha.<br>
+          <a href="#">Política de Privacidade</a> | <a href="#">Termos de Uso</a></p>
+      </div>
+      <div class="footer-block">
+        <h4>Contato</h4>
+        <p>Email: chalemonjolo@gmail.com<br>Telefone: (31) 98468-5569</p>
+        <a class="footer-whatsapp" href="https://wa.me/message/5V5UHMD44VEFJ1" target="_blank" rel="noopener">Fale Conosco pelo WhatsApp</a>
+      </div>
+      <div class="footer-block">
+        <h4>Siga-nos</h4>
+        <div class="social-links">
+          <a href="https://share.google/mJyr5HfHS1d31opUF" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/SEUFACEBOOK" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Chalé Monjolo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de imagem">
+    <span class="close-btn" aria-label="Fechar">&times;</span>
+    <div class="lightbox-content-wrapper">
+      <img id="lightbox-img" class="lightbox-content" alt="">
+    </div>
+    <div class="lightbox-caption" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
